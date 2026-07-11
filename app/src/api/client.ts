@@ -14,7 +14,12 @@ export function setAuthToken(token: string | null) {
 }
 
 async function request<T>(path: string, init?: RequestInit & { form?: FormData }): Promise<T> {
-  const headers: Record<string, string> = { ...(init?.headers as Record<string, string>) };
+  const headers: Record<string, string> = {
+    // Lets this API run behind localtunnel (loca.lt) during development
+    // without the tunnel's anti-abuse interstitial page swallowing requests.
+    "bypass-tunnel-reminder": "true",
+    ...(init?.headers as Record<string, string>),
+  };
   if (authToken) headers.Authorization = `Bearer ${authToken}`;
 
   let body = init?.body;
