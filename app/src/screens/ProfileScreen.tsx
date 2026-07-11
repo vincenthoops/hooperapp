@@ -21,7 +21,7 @@ export function ProfileScreen() {
 
   return (
     <View style={styles.container}>
-      <AvatarView equip={equip} size={150} />
+      <AvatarView equip={equip} size={220} />
       <Text style={styles.name}>{user?.displayName}</Text>
       <Text style={styles.email}>{user?.email}</Text>
       <View style={{ marginTop: spacing(2) }}>

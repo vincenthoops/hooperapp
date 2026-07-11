@@ -48,7 +48,7 @@ export function HomeScreen({ navigation }: Props) {
       </View>
 
       <View style={styles.avatarRow}>
-        <AvatarView equip={equip} size={110} />
+        <AvatarView equip={equip} size={160} />
         <View style={{ flex: 1, marginLeft: spacing(2) }}>
           <Text style={styles.cta}>Got new film?</Text>
           <Text style={styles.ctaSub}>Submit it and get a custom workout built from what the AI sees.</Text>
