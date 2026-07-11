@@ -10,7 +10,17 @@ server/            Express + Prisma (SQLite) API
 app/                Expo (React Native) mobile app
 tools/asset-gen/    Script that procedurally draws the pixel-art avatar layers
 shared/             Data shared between server and asset-gen (shop catalog)
+ios/                "Hoop With Intention" - a native SwiftUI iOS app (Xcode project)
 ```
+
+## Hoop With Intention (native iOS app)
+
+`ios/HoopWithIntention` is a standalone SwiftUI/MVVM iOS app implementing the
+same core loop (submit film → AI analysis → prescribed drills → coins →
+avatar shop) with a dark/purple design system, mock AI analysis, and local
+persistence. Open `ios/HoopWithIntention/HoopWithIntention.xcodeproj` in
+Xcode 16+ and run on an iOS 17+ simulator. See `ios/HoopWithIntention/README.md`
+for details.
 
 ## How it fits together
 
