@@ -1,0 +1,22 @@
+[
+  { "slug": "shirt_grey", "name": "Grey Tee", "slot": "SHIRT", "price": 0, "assetKey": "shirt_grey", "rarity": "starter" },
+  { "slug": "shirt_black", "name": "Black Tee", "slot": "SHIRT", "price": 50, "assetKey": "shirt_black", "rarity": "common" },
+  { "slug": "shirt_white", "name": "White Tee", "slot": "SHIRT", "price": 80, "assetKey": "shirt_white", "rarity": "common" },
+  { "slug": "shirt_red", "name": "Red Jersey", "slot": "SHIRT", "price": 120, "assetKey": "shirt_red", "rarity": "rare" },
+  { "slug": "shirt_blue", "name": "Blue Jersey", "slot": "SHIRT", "price": 120, "assetKey": "shirt_blue", "rarity": "rare" },
+
+  { "slug": "shorts_black", "name": "Black Shorts", "slot": "SHORTS", "price": 0, "assetKey": "shorts_black", "rarity": "starter" },
+  { "slug": "shorts_white", "name": "White Shorts", "slot": "SHORTS", "price": 60, "assetKey": "shorts_white", "rarity": "common" },
+  { "slug": "shorts_red", "name": "Red Shorts", "slot": "SHORTS", "price": 90, "assetKey": "shorts_red", "rarity": "rare" },
+  { "slug": "shorts_blue", "name": "Blue Shorts", "slot": "SHORTS", "price": 90, "assetKey": "shorts_blue", "rarity": "rare" },
+
+  { "slug": "shoes_classic", "name": "Classic Black/White", "slot": "SHOES", "price": 0, "assetKey": "shoes_classic", "rarity": "starter" },
+  { "slug": "shoes_red", "name": "Red Highs", "slot": "SHOES", "price": 150, "assetKey": "shoes_red", "rarity": "rare" },
+  { "slug": "shoes_blue", "name": "Blue Highs", "slot": "SHOES", "price": 150, "assetKey": "shoes_blue", "rarity": "rare" },
+  { "slug": "shoes_gold", "name": "Gold Limited", "slot": "SHOES", "price": 400, "assetKey": "shoes_gold", "rarity": "legendary" },
+
+  { "slug": "hat_headband_black", "name": "Black Headband", "slot": "HAT", "price": 60, "assetKey": "hat_headband_black", "rarity": "common" },
+  { "slug": "hat_headband_red", "name": "Red Headband", "slot": "HAT", "price": 60, "assetKey": "hat_headband_red", "rarity": "common" },
+  { "slug": "hat_cap_black", "name": "Black Cap", "slot": "HAT", "price": 130, "assetKey": "hat_cap_black", "rarity": "rare" },
+  { "slug": "hat_cap_snapback", "name": "Gold Snapback", "slot": "HAT", "price": 180, "assetKey": "hat_cap_snapback", "rarity": "legendary" }
+]

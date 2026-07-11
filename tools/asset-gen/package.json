@@ -1,0 +1,12 @@
+{
+  "name": "hooperapp-asset-gen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  }
+}
